@@ -1,0 +1,220 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --main: #455174;
+    --light: #fafafa;
+    --yellow: #FFDF8B;
+    --dark: #202636;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+    transition: .3s ease all;
+}
+
+body {
+    width: 100%;
+    font-family: "Inter", sans-serif;
+    position: relative;
+}
+
+header {
+    background-color: var(--main);
+    width: 100%;
+    height: 4rem;
+    position: sticky;
+    top: 0;
+
+    nav {
+        width: 1080px;
+        height: 4rem;
+        padding: 0 1rem;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        .logo {
+            height: 2rem;
+
+            img {
+                height: 100%;
+            }
+        }
+
+        .menu {
+            height: 4rem;
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+
+            li {
+                list-style-type: none;
+
+                a {
+                    color: var(--light);
+
+                    &:hover {
+                        color: var(--yellow);
+                    }
+                }
+            }
+        }
+    }
+}
+
+main {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    #hero {
+        width: 100%;
+        padding: 0 1rem;
+        background-color: var(--dark);
+        scroll-margin: 4rem;
+
+        .content {
+            width: 1080px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            .text {
+                h1 {
+                    font-size: 3.5rem;
+                    font-weight: 300;
+                    color: var(--light);
+                }
+
+                .lead {
+                    color: var(--light);
+                    font-weight: 200;
+                    font-size: 1.5rem;
+                    text-align: center;
+                    text-transform: uppercase;
+                }
+            }
+
+            figure {
+                img {
+                    width: 100%;
+                }
+            }
+        }
+    }
+
+    #sobre {
+        width: 100%;
+        padding: 0 1rem;
+        background-color: var(--light);
+        scroll-margin: 4rem;
+
+        .content {
+            width: 1080px;
+            height: fit-content;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            grid-template-rows: 4rem auto;
+            gap: 1rem;
+            align-items: center;
+
+            h2 {
+                font-size: 2rem;
+                height: 4rem;
+                font-weight: 300;
+                padding-bottom: 2rem;
+                grid-column: 2;
+                grid-row: 1;
+            }
+
+            .text {
+                grid-column: 1;
+                grid-row: 2;
+
+                p {
+                    padding-bottom: 1rem;
+                }
+            }
+
+            figure {
+                grid-column: 2;
+                grid-row: 2;
+            }
+        }
+    }
+
+    #trabalhos {
+        width: 100%;
+        background-color: var(--dark);
+        scroll-margin: 4rem;
+
+        h2 {
+            padding: 2rem 0;
+            text-align: center;
+            font-size: 2rem;
+            font-weight: 200;
+            color: var(--light);
+        }
+
+        .cards {
+            width: 1080px;
+            min-height: 600px;
+            margin: 0 auto;
+            padding-bottom: 2rem;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: auto;
+            gap: 1rem;
+
+            .card {
+                border: 1px solid white;
+                border-radius: 1rem;
+                /* corner-shape: bevel; 
+                corner-shape: square;
+                corner-shape: notch;
+                corner-shape: scoop;
+                corner-shape: squircle;*/
+            }
+        }
+    }
+
+    #contato {
+        width: 100%;
+        padding: 2rem 1rem;
+        scroll-margin: 4rem;
+
+        .content {
+            width: 1080px;
+            margin: 0 auto;
+        }
+    }
+}
+
+
+footer {
+    width: 100%;
+    height: 4rem;
+    background-color: var(--main);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    p {
+        color: var(--light);
+    }
+}
